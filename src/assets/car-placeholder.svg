@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Autó kép helyőrző">
+  <rect width="800" height="500" fill="#e2e8f0"/>
+  <path d="M210 310h380l-45-95H260l-50 95Z" fill="#94a3b8"/>
+  <circle cx="300" cy="330" r="42" fill="#475569"/>
+  <circle cx="500" cy="330" r="42" fill="#475569"/>
+  <path d="M290 235h95v65H250l40-65Zm125 0h95l35 65H415v-65Z" fill="#f8fafc"/>
+</svg>

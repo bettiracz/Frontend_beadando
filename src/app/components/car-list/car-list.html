@@ -1,0 +1,20 @@
+<h1>Eladó autók</h1>
+
+
+<div *ngIf="loading" class="message">Betöltés...</div>
+<div *ngIf="error" class="message error">{{ error }}</div>
+
+<div class="car-list" *ngIf="!loading && !error">
+  <div class="car-card" *ngFor="let car of cars">
+    <img [src]="car.image || 'assets/car-placeholder.svg'" [alt]="car.title" />
+
+    <div class="car-info">
+      <h2>{{ car.brand }} {{ car.model }}</h2>
+      <p class="title">{{ car.title }}</p>
+      <p><strong>Évjárat:</strong> {{ car.year || 'Nincs adat' }}</p>
+      <p><strong>Üzemanyag:</strong> {{ car.fuel || 'Nincs adat' }}</p>
+      <p><strong>Futott km:</strong> {{ car.mileageKm || 'Nincs adat' }}</p>
+      <p class="price">{{ car.salePriceText || car.priceText || 'Ár nincs megadva' }}</p>
+    </div>
+  </div>
+</div>
